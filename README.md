@@ -30,6 +30,22 @@ Based on a predefined threshold, the system classifies vibrations as normal or a
 - Real-time OLED display and LED indication.
 - Schematic and PCB design using KiCad.
 
+## My Contribution
+
+This project was completed as a team of three. I was actively involved in the development of the system, from the initial project idea to hardware implementation and testing.
+
+My contributions included:
+
+- Developing the project idea and designing the system architecture.
+- Programming the ESP32 and interfacing the MPU6050 sensor.
+- Implementing digital filtering, RMS calculation and DFT-based frequency estimation.
+- Designing the circuit schematic and PCB layout using KiCad.
+- Working on PCB fabrication, component soldering and hardware assembly.
+- Interfacing the OLED display and LEDs for real-time monitoring.
+- Testing and debugging the hardware and firmware to verify system functionality.
+
+Through this project, I gained practical experience in integrating embedded programming, digital signal processing and PCB design into a working hardware system.
+
 ## Learning Outcomes
 
 This project helped me understand sensor interfacing, embedded systems, PCB design and the practical application of digital signal processing.
